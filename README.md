@@ -59,7 +59,7 @@ To run this project locally, follow the steps below:
 
 1. **Clone the Repository**:
     ```bash
-    git clone https://github.com/your-username/Stock-Price-Prediction-Using-Machine-Learning.git
+    git clone https://github.com/manojkumar1502/Stock-Price-Prediction-Using-Machine-Learning.git
     cd Stock-Price-Prediction-Using-Machine-Learning
     ```
 
